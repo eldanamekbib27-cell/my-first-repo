@@ -20,3 +20,5 @@ This repository contains the second-year laboratory assignment for:
 - Name: __________________________
 - Student ID: _____________________
 - Section/Group: _________________
+
+## This is my first GitHub project
