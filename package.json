@@ -1,0 +1,27 @@
+{
+  "name": "my-first-repo",
+  "version": "1.0.0",
+  "description": "This repository contains the second-year laboratory assignment for:",
+  "main": "sayHello.js",
+  "scripts": {
+    "lint": "eslint sayHello.js",
+    "test": "npm run lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eldanamekbib27-cell/my-first-repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eldanamekbib27-cell/my-first-repo/issues"
+  },
+  "homepage": "https://github.com/eldanamekbib27-cell/my-first-repo#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}

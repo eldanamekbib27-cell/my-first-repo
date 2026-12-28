@@ -1,0 +1,10 @@
+ESLint version: 10.17.0
+Command: npm run lint
+Result: Passed with no errors or warnings.
+
+Final code:
+function sayHello(name) {
+  console.log("Hello, " + name);
+}
+
+module.exports = sayHello;
