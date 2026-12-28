@@ -22,3 +22,7 @@ This repository contains the second-year laboratory assignment for:
 - Section/Group: _________________
 
 ## This is my first GitHub project
+
+## Pull Request Collaboration Exercise
+
+This section was added on the feature branch and reviewed through a pull request.
