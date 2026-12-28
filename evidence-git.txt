@@ -1,6 +1,6 @@
-Repository: https://github.com/eldanamekbib27-cell/my-first-repo
+Repository: https://github.com/kua-University/software-engineering-labs
 Branch: main
-Pull Request: https://github.com/eldanamekbib27-cell/my-first-repo/pull/1
+Pull Request: https://github.com/kua-University/software-engineering-labs/pull/1
 
 Initial commit: 42850d4
 Feature commit: 18dcea6

@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/eldanamekbib27-cell/my-first-repo.git"
+    "url": "git+https://github.com/kua-University/software-engineering-labs.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/eldanamekbib27-cell/my-first-repo/issues"
+    "url": "https://github.com/kua-University/software-engineering-labs/issues"
   },
-  "homepage": "https://github.com/eldanamekbib27-cell/my-first-repo#readme",
+  "homepage": "https://github.com/kua-University/software-engineering-labs#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
